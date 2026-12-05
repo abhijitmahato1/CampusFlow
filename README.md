@@ -4,6 +4,10 @@ CampusFlow is a full-stack Student Management System designed to simplify academ
 
 Built using React, Node.js, Express.js, and MySQL, the application provides role-based access for administrators, faculty members, and students.
 
+## Dashboard Preview
+
+![CampusFlow Admin Dashboard](screenshots/Dashboard.png)
+
 ## Features
 
 ### Dashboard
